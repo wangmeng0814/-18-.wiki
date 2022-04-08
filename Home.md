@@ -1,1 +1,1 @@
-Welcome to the -18- wiki!
+共同抗疫
